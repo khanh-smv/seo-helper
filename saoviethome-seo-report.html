@@ -53,7 +53,7 @@
             <span><b>Thị trường:</b> Việt Nam, tiếng Việt</span>
             <span><b>Dữ liệu:</b> 25–28/11/2026</span>
             <span
-              ><b>Audit:</b> 25/11 09:50 (595 trang) và 28/11 17:24 (463 trang),
+              ><b>Audit:</b> 25/11 09:50 (595 trang) và 28/11 18:19 (463 trang),
               cả hai quét hết. Lần 25/11 loại <code>/cart/</code>,
               <code>/my-account/</code>, <code>/*/page/</code>,
               <code>?add-to-cart=</code>, <code>?per_page=</code>,
@@ -160,7 +160,7 @@
                   <td class="n">1</td>
                   <td class="n">1</td>
                   <td><span class="st ok">Đã hết</span></td>
-                  <td>Lần 07:29 và 14:40 báo 198 và 193 trang; loại 92 URL lưu trữ theo tháng (<code>/2025/03/</code>…, Rank Math chuyển về trang chủ qua PHP, 2,2 đến 3,1 giây, không cache) khỏi audit thì còn 1. Nguyên nhân chưa chắc: 12 URL 301 khác (3,4 đến 6,8 giây) không được tính vào mục này</td>
+                  <td>Lần 07:29 và 14:40 báo 198 và 193 trang; loại 92 URL lưu trữ theo tháng (<code>/2025/03/</code>…, Rank Math chuyển về trang chủ qua PHP, 2,2 đến 3,1 giây, không cache) khỏi audit thì còn 1. Lần 17:24, 12 URL 301 đo 3,4 đến 6,8 giây vẫn không được tính vào mục này; sau khi chuyển 19 URL sang Cloudflare, lần 18:19 các URL 301 đã kiểm tra (24 trong 38) đều dưới 0,4 giây</td>
                 </tr>
                 <tr>
                   <th scope="row">Heading nhảy cấp</th>
@@ -185,7 +185,7 @@
           <h2>Đã thực hiện</h2>
           <p class="sub">
             Các việc đã làm từ audit đầu tiên, và kết quả đo được ở audit
-            28/11 (17:24).
+            28/11 (18:19).
           </p>
           <div class="tablebox">
             <table style="min-width: 760px">
@@ -361,7 +361,7 @@
                 </tr>
                 <tr>
                   <th scope="row"><code>/shop/</code></th>
-                  <td>Có H1 "Shop"; audit 17:24 không còn báo thiếu H1. Trang không có link ở menu hay trang chủ, chỉ có nút "Back to products" trên trang sản phẩm.</td>
+                  <td>Có H1 "Shop"; audit 18:19 không còn báo thiếu H1. Trang không có link ở menu hay trang chủ, chỉ có nút "Back to products" trên trang sản phẩm.</td>
                 </tr>
                 <tr>
                   <th scope="row"><code>/phong-khach-go-oc-cho/tu-tho/</code></th>
@@ -517,7 +517,7 @@
                 ms khi có cache). Chưa biết vì sao các trang sản phẩm (gba-14…)
                 từng đo 3,9 đến 5,4 giây ở lần 14:40, và chưa biết ngưỡng "chậm"
                 của audit (12 URL 301 đo 3,4 đến 6,8 giây không được tính là
-                chậm ở lần 17:24). Heading nhảy cấp còn 103 chưa xem chi tiết, chỉ kiểm
+                chậm ở lần 17:24; lần 18:19 sau khi chuyển sang Cloudflare, 24 URL 301 đã xem đều dưới 0,4 giây). Heading nhảy cấp còn 103 chưa xem chi tiết, chỉ kiểm
                 tra trang chủ và một trang bàn thờ. Trang còn thiếu H1:
                 <code>/tag/trang-chu/</code>.
               </li>
@@ -527,7 +527,7 @@
                 nhân. Số trang quét giảm vì lần 14:40 loại thêm <code>/author/</code> và
                 <code>/product-tag/</code>, lần 17:24 loại thêm <code>/20*/</code>; các số liệu giảm theo (thiếu meta, trang
                 noindex) không hoàn toàn do sửa lỗi. Các audit khác cùng ngày
-                (03:10, 04:42, 07:29, 14:40) không dùng để so sánh.
+                (03:10, 04:42, 07:29, 14:40, 17:24) không dùng để so sánh.
               </li>
               <li>
                 Số liên kết hỏng còn 93: chỉ kiểm tra mẫu 12 liên kết của audit
@@ -541,7 +541,7 @@
             <ul>
               <li>
                 <b>OpenSEO:</b> site audit 25/11/2026 (595 trang) và 28/11/2026
-                17:24 (463 trang, không chạy Lighthouse); đo lường GA4 và dữ
+                18:19 (463 trang, không chạy Lighthouse); đo lường GA4 và dữ
                 liệu Search Console (29/10 đến 25/11).
               </li>
               <li>
