@@ -39,24 +39,26 @@
           <p class="lede">
             Từ audit đầu tiên (25/11) đến audit 28/11 đã sửa nhiều lỗi nặng:
             liên kết nội bộ hỏng giảm từ 230 xuống 93, trang lỗi 4xx từ 29
-            xuống 9, trang có nhiều H1 từ 58 xuống 0, chuỗi chuyển hướng từ 2
-            xuống 0. Đã cài Site Kit và nối GA4, Search Console với OpenSEO. Còn
-            lại: 9 URL cũ chờ người làm nội dung chọn trang đích, số trang thiếu
-            H1 (84) cần xóa cache FlyingPress rồi audit lại vì phần lớn đã có H1
-            trong HTML mới, và việc dọn Tag Manager.
+            xuống 9, trang có nhiều H1 từ 58 xuống 0, trang thiếu H1 từ 189
+            xuống 1, ảnh thiếu alt từ 482 xuống 0, title dài từ 366 xuống 76, thiếu meta từ 82 xuống 13 (do bỏ tag đã noindex khỏi audit).
+            Đã cài Site Kit và nối GA4, Search Console với OpenSEO. Còn lại: 9
+            URL cũ chờ người làm nội dung chọn trang đích, title và meta trùng,
+            việc dọn Tag Manager, và phản hồi chậm (193 trang) chưa rõ nguyên
+            nhân. Heading nhảy cấp đã giảm từ 172 xuống 103 sau khi sửa header
+            và trang chủ.
           </p>
           <div class="meta">
             <span><b>Website:</b> saoviethome.vn</span>
             <span><b>Thị trường:</b> Việt Nam, tiếng Việt</span>
             <span><b>Dữ liệu:</b> 25–28/11/2026</span>
             <span
-              ><b>Audit:</b> 25/11 09:50 (595 trang) và 28/11 04:58 (586 trang),
+              ><b>Audit:</b> 25/11 09:50 (595 trang) và 28/11 14:40 (517 trang),
               cả hai quét hết. Lần 25/11 loại <code>/cart/</code>,
               <code>/my-account/</code>, <code>/*/page/</code>,
               <code>?add-to-cart=</code>, <code>?per_page=</code>,
               <code>?ucterms=</code>, <code>?per_row=</code> và
-              <code>?shop_view=list</code>; cấu hình lần 28/11 chưa đối chiếu
-              lại</span
+              <code>?shop_view=list</code>; cấu hình lần 28/11 loại thêm <code>/author/</code> và
+              <code>/product-tag/</code></span
             >
           </div>
         </header>
@@ -76,7 +78,7 @@
                 <tr>
                   <th>Chỉ số</th>
                   <th class="n">25/11 (595 trang)</th>
-                  <th class="n">28/11 (586 trang)</th>
+                  <th class="n">28/11 (517 trang)</th>
                   <th>Trạng thái</th>
                   <th>Ghi chú</th>
                 </tr>
@@ -85,9 +87,9 @@
                 <tr>
                   <th scope="row">Số trang quét</th>
                   <td class="n">595</td>
-                  <td class="n">586</td>
+                  <td class="n">517</td>
                   <td><span class="st ok">Quét hết</span></td>
-                  <td>Chênh 9 trang, chưa rõ nguyên nhân (cấu hình loại trừ của lần mới chưa đối chiếu)</td>
+                  <td>Ít hơn 78 trang vì lần này loại <code>/author/</code> và <code>/product-tag/</code> (68 tag đã noindex). Không so sánh trực tiếp với 595 trang ban đầu</td>
                 </tr>
                 <tr>
                   <th scope="row">Liên kết nội bộ hỏng</th>
@@ -106,9 +108,9 @@
                 <tr>
                   <th scope="row">Trang thiếu thẻ H1</th>
                   <td class="n">189</td>
-                  <td class="n">84</td>
-                  <td><span class="st warn">Cần xóa cache</span></td>
-                  <td>68 tag sản phẩm, 13 trang (11 danh mục con, Shop, Liên hệ) và 3 trang chưa xử lý. HTML mới đã có H1 (đã kiểm tra mẫu), nhưng FlyingPress còn trả bản cũ</td>
+                  <td class="n">1</td>
+                  <td><span class="st ok">Gần hết</span></td>
+                  <td>Còn <code>/tag/trang-chu/</code>. Trang tác giả đã được loại khỏi audit</td>
                 </tr>
                 <tr>
                   <th scope="row">Trang có nhiều thẻ H1</th>
@@ -120,16 +122,16 @@
                 <tr>
                   <th scope="row">Trang thiếu meta description</th>
                   <td class="n">82</td>
-                  <td class="n">82</td>
+                  <td class="n">13</td>
                   <td><span class="st warn">Cần xử lý</span></td>
-                  <td>68 trong 82 là trang tag sản phẩm</td>
+                  <td>Giảm vì tag sản phẩm (68 trang, đã noindex) không còn trong audit. 13 trang còn lại: 6 danh mục dự án, 4 danh mục sản phẩm (tủ rượu, bàn phấn, giường ngủ, tủ quần áo), <code>/tin-tuc/</code>, <code>/tag/trang-chu/</code>, <code>/uncategorized/</code></td>
                 </tr>
                 <tr>
                   <th scope="row">Trang có ảnh thiếu alt</th>
                   <td class="n">482</td>
-                  <td class="n">485</td>
-                  <td><span class="st warn">Cần xử lý</span></td>
-                  <td>Mỗi trang thiếu đúng 3 ảnh, là ảnh trong template</td>
+                  <td class="n">0</td>
+                  <td><span class="st ok">Đã hết</span></td>
+                  <td>Đã bổ sung alt cho 3 ảnh trong template</td>
                 </tr>
                 <tr>
                   <th scope="row">Title trùng / meta description trùng</th>
@@ -148,23 +150,23 @@
                 <tr>
                   <th scope="row">Title dài hơn 60 ký tự</th>
                   <td class="n">366</td>
-                  <td class="n">368</td>
-                  <td><span class="st warn">Mức thông tin</span></td>
-                  <td>Do hậu tố title dài khoảng 50 ký tự</td>
+                  <td class="n">76</td>
+                  <td><span class="st ok">Đã giảm</span></td>
+                  <td>Sau khi rút hậu tố. Ba trang mẫu còn lại đều là trang dự án có tên dài (62 đến 80 ký tự); chưa xem hết 77 trang</td>
                 </tr>
                 <tr>
                   <th scope="row">Trang phản hồi chậm</th>
                   <td class="n">1</td>
-                  <td class="n">1</td>
-                  <td><span class="st ok">Mức thông tin</span></td>
-                  <td>Một bài tin tức</td>
+                  <td class="n">193</td>
+                  <td><span class="st warn">Tăng mạnh</span></td>
+                  <td>Mức thông tin. Mẫu 4 trang sản phẩm: 3,9 đến 5,4 giây. Chưa kiểm tra nguyên nhân (có thể cache chưa được dựng lại sau lần xóa gần nhất)</td>
                 </tr>
                 <tr>
                   <th scope="row">Heading nhảy cấp</th>
                   <td class="n">109</td>
-                  <td class="n">88</td>
+                  <td class="n">103</td>
                   <td><span class="st warn">Mức thông tin</span></td>
-                  <td>Giảm sau khi hạ H1 thừa; chưa tìm nguyên nhân phần còn lại</td>
+                  <td>Đã giảm từ 172 sau khi đổi 3 info box ở header và tiêu đề trang chủ từ H4 sang div. Phần còn lại chủ yếu là H3 trong mô tả sản phẩm, đã quyết không sửa</td>
                 </tr>
                 <tr>
                   <th scope="row">Công cụ đo truy cập</th>
@@ -182,7 +184,7 @@
           <h2>Đã thực hiện</h2>
           <p class="sub">
             Các việc đã làm từ audit đầu tiên, và kết quả đo được ở audit
-            28/11.
+            28/11 (14:40).
           </p>
           <div class="tablebox">
             <table style="min-width: 760px">
@@ -227,7 +229,32 @@
                 <tr>
                   <th scope="row">Thêm H1 vào mẫu giao diện</th>
                   <td class="n">28/11</td>
-                  <td>Mẫu bài viết (Post Title, 28px), mẫu danh mục (Archive Title), bố cục sản phẩm (cho <code>/shop/</code>, danh mục và tag sản phẩm), trang Giới thiệu và Liên hệ (đổi thẻ tiêu đề có sẵn sang H1, giao diện không đổi). Mẫu bài viết và danh mục thêm tiêu đề hiển thị mới</td>
+                  <td>Mẫu bài viết (Post Title, 28px), mẫu danh mục (Archive Title), bố cục sản phẩm (cho <code>/shop/</code>, danh mục và tag sản phẩm), trang Giới thiệu và Liên hệ (đổi thẻ tiêu đề có sẵn sang H1, giao diện không đổi). Mẫu bài viết và danh mục thêm tiêu đề hiển thị mới. Sau khi xóa cache FlyingPress, số trang thiếu H1 còn 2</td>
+                </tr>
+                <tr>
+                  <th scope="row">Đặt noindex cho tag sản phẩm</th>
+                  <td class="n">28/11</td>
+                  <td>68 trang <code>/product-tag/…</code> không còn trong sơ đồ trang; trang noindex 1 → 69</td>
+                </tr>
+                <tr>
+                  <th scope="row">Rút ngắn hậu tố title</th>
+                  <td class="n">28/11</td>
+                  <td>Đổi tên website trong WordPress (Rank Math dùng làm hậu tố). Title dài 368 → 77</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bổ sung alt cho ảnh template và ảnh sản phẩm</th>
+                  <td class="n">28/11</td>
+                  <td>Ảnh thiếu alt 485 → 0</td>
+                </tr>
+                <tr>
+                  <th scope="row">Heading nhảy cấp do mẫu giao diện</th>
+                  <td class="n">28/11</td>
+                  <td>Đổi 3 info box ở header (Hotline, VP & nhà máy, VP thiết kế) và tiêu đề &quot;Công trình thực tế…&quot; ở trang chủ từ H4 sang div. Trang chủ giờ là h1 → h2 → h3. Số trang nhảy cấp 172 → 103. Phần trong nội dung (H3 trong mô tả sản phẩm, bài viết tự gõ) quyết định không sửa</td>
+                </tr>
+                <tr>
+                  <th scope="row">Loại <code>/author/</code> và <code>/product-tag/</code> khỏi audit</th>
+                  <td class="n">28/11</td>
+                  <td>Hai nhóm trang không cần chỉ mục. Số trang quét 586 → 517</td>
                 </tr>
               </tbody>
             </table>
@@ -320,7 +347,7 @@
                 </tr>
                 <tr>
                   <th scope="row"><code>/product-tag/saoviethome/</code></th>
-                  <td>HTML mới có H1 (tên thẻ, hiện kèm tiền tố "Thẻ:"); bản cache FlyingPress cũ chưa có. Cho phép lập chỉ mục, vẫn chưa có meta description.</td>
+                  <td>Có H1 (tên thẻ, kèm tiền tố "Thẻ:"). Đã noindex nên không còn cần meta description; không còn trong audit từ 14:40.</td>
                 </tr>
                 <tr>
                   <th scope="row"><code>/tin-tuc/</code> và bài tin tức</th>
@@ -328,7 +355,7 @@
                 </tr>
                 <tr>
                   <th scope="row"><code>/shop/</code></th>
-                  <td>HTML mới có H1 "Shop"; bản cache cũ chưa có. Trang không có link ở menu hay trang chủ, chỉ có nút "Back to products" trên trang sản phẩm.</td>
+                  <td>Có H1 "Shop"; audit 14:40 không còn báo thiếu H1. Trang không có link ở menu hay trang chủ, chỉ có nút "Back to products" trên trang sản phẩm.</td>
                 </tr>
                 <tr>
                   <th scope="row"><code>/phong-khach-go-oc-cho/tu-tho/</code></th>
@@ -349,7 +376,7 @@
                 <tr>
                   <th>Loại lỗi</th>
                   <th class="n">25/11 (595 trang)</th>
-                  <th class="n">28/11 (586 trang)</th>
+                  <th class="n">28/11 (517 trang)</th>
                   <th>Mức</th>
                 </tr>
               </thead>
@@ -363,19 +390,19 @@
                 <tr>
                   <th scope="row">Ảnh thiếu alt</th>
                   <td class="n">482</td>
-                  <td class="n">485</td>
+                  <td class="n">0</td>
                   <td>Cảnh báo</td>
                 </tr>
                 <tr>
                   <th scope="row">Thiếu H1</th>
                   <td class="n">189</td>
-                  <td class="n">84</td>
-                  <td>Cảnh báo (phần lớn do cache cũ)</td>
+                  <td class="n">1</td>
+                  <td>Cảnh báo</td>
                 </tr>
                 <tr>
                   <th scope="row">Thiếu meta description</th>
                   <td class="n">82</td>
-                  <td class="n">82</td>
+                  <td class="n">13</td>
                   <td>Cảnh báo</td>
                 </tr>
                 <tr>
@@ -411,7 +438,7 @@
                 <tr>
                   <th scope="row">Title quá dài</th>
                   <td class="n">366</td>
-                  <td class="n">368</td>
+                  <td class="n">76</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
@@ -429,13 +456,13 @@
                 <tr>
                   <th scope="row">Heading nhảy cấp</th>
                   <td class="n">109</td>
-                  <td class="n">88</td>
+                  <td class="n">103</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
                   <th scope="row">Phản hồi chậm</th>
                   <td class="n">1</td>
-                  <td class="n">1</td>
+                  <td class="n">193</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
@@ -447,14 +474,14 @@
                 <tr>
                   <th scope="row">Trang sâu trong cấu trúc</th>
                   <td class="n">2</td>
-                  <td class="n">5</td>
+                  <td class="n">6</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
                   <th scope="row">Trang noindex</th>
                   <td class="n">1</td>
-                  <td class="n">1</td>
-                  <td>Thông tin</td>
+                  <td class="n">0</td>
+                  <td>Thông tin (tag đã noindex, không còn trong audit)</td>
                 </tr>
               </tbody>
             </table>
@@ -479,19 +506,18 @@
                 OpenSEO chưa có thông tin về mục tiêu hay đối thủ.
               </li>
               <li>
-                <b>Số trang thiếu H1 (84) chưa phản ánh đúng.</b> Ngày 28/11 đã
-                kiểm tra bản HTML mới của <code>/lien-he/</code>,
-                <code>/shop/</code>, một danh mục con và một tag sản phẩm: đều đã
-                có H1, nhưng bản FlyingPress đang trả (HIT) vẫn là bản cũ không
-                có H1. Chưa kiểm tra riêng từng trang trong 84 trang. Ba trang
-                chưa xử lý: <code>/author/saoviethome/</code>,
-                <code>/tag/trang-chu/</code>, <code>/uncategorized/</code>.
+                <b>Phản hồi chậm (1 → 193) chưa tìm nguyên nhân.</b> Chưa đo thời
+                gian phản hồi từng trang. Heading nhảy cấp còn 103 chưa xem
+                chi tiết, chỉ kiểm tra trang chủ và một trang bàn thờ. Trang
+                còn thiếu H1: <code>/tag/trang-chu/</code>.
               </li>
               <li>
                 Cấu hình loại trừ của audit 28/11 không được đối chiếu lại với
                 lần 25/11, nên chênh lệch 9 trang (595 → 586) chưa rõ nguyên
-                nhân. Một audit khác cùng ngày (04:42, 479 trang) không dùng
-                trong báo cáo này.
+                nhân. Số trang quét giảm vì lần 14:40 loại thêm <code>/author/</code> và
+                <code>/product-tag/</code>; các số liệu giảm theo (thiếu meta, trang
+                noindex) không hoàn toàn do sửa lỗi. Các audit khác cùng ngày
+                (03:10, 04:42, 07:29) không dùng để so sánh.
               </li>
               <li>
                 Số liên kết hỏng còn 93: chỉ kiểm tra mẫu 12 liên kết của audit
@@ -505,7 +531,7 @@
             <ul>
               <li>
                 <b>OpenSEO:</b> site audit 25/11/2026 (595 trang) và 28/11/2026
-                04:58 (586 trang, không chạy Lighthouse); đo lường GA4 và dữ
+                14:40 (517 trang, không chạy Lighthouse); đo lường GA4 và dữ
                 liệu Search Console (29/10 đến 25/11).
               </li>
               <li>

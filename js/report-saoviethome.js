@@ -44,57 +44,13 @@
       "src": "OpenSEO (audit 28/11), kiểm tra trực tiếp"
     },
     {
-      "g": "now",
-      "t": "Xóa cache FlyingPress và audit lại để xác nhận H1",
-      "tag": [
-        "warn",
-        "Số 84 chưa phản ánh đúng"
-      ],
-      "why": "Audit 28/11 còn báo 84 trang thiếu H1: 68 tag sản phẩm, 11 danh mục con, <code>/shop/</code>, <code>/lien-he/</code> và 3 trang khác. Bản HTML mới của <code>/lien-he/</code>, <code>/shop/</code>, một danh mục con và một tag sản phẩm đã có H1, nhưng FlyingPress đang trả bản cache cũ (HIT) không có H1; Google cũng sẽ thấy bản cache. Ba trang chưa xử lý: <code>/author/saoviethome/</code>, <code>/tag/trang-chu/</code>, <code>/uncategorized/</code>.",
-      "how": "Xóa toàn bộ cache FlyingPress, chạy lại audit. Sau đó xử lý 3 trang còn thiếu (kiểm tra mẫu giao diện của trang tác giả, thẻ bài viết và danh mục mặc định).",
-      "verify": "Audit mới còn khoảng 3 trang thiếu H1.",
-      "who": "Quản trị website",
-      "src": "OpenSEO (audit 28/11), kiểm tra trực tiếp (có và không có cache)"
-    },
-    {
       "g": "month",
-      "t": "Xử lý các trang tag sản phẩm: noindex hoặc viết meta",
-      "tag": [
-        "warn",
-        "Có dữ liệu Search Console"
-      ],
-      "why": "68 trang <code>/product-tag/…</code> đều thiếu meta description, đang cho lập chỉ mục (<code>index</code>) và có sơ đồ trang riêng. Sau ngày 28/11 chúng đã có H1 (tên thẻ, kèm tiền tố 'Thẻ:'). Search Console (29/10 đến 25/11) cho thấy phần lớn tag có rất ít lượt hiển thị (tag <code>saoviethome</code> 31, <code>sofa-go-oc-cho</code> 18, <code>ke-tivi-treo</code> 12) và 0 lượt nhấp.",
-      "how": "Tag không có lượt hiển thị: Rank Math → Tiêu đề &amp; mô tả → Thẻ sản phẩm, bật noindex và tắt khỏi sơ đồ trang. Tag có lượt hiển thị: viết meta description. Danh sách tag cần giữ do người làm nội dung chọn.",
-      "verify": "Sơ đồ trang không còn tag không dùng; audit sau không còn báo thiếu meta cho các trang tag.",
-      "who": "SEO, nội dung",
-      "src": "OpenSEO (audit và Search Console), curl"
-    },
-    {
-      "g": "month",
-      "t": "Rút gọn mẫu title (368 title dài hơn 60 ký tự)",
-      "why": "Nhiều title thêm hậu tố \" - Sao Việt Home | Thi Công Nội Thất Cao Cấp Uy Tín\" (khoảng 50 ký tự). Đã thấy ở trang tin tức, dự án, sản phẩm và tag. Trang chủ đã được viết lại (51 ký tự). Với hậu tố này, hầu hết title vượt 60 ký tự và có thể bị Google cắt.",
-      "how": "Rank Math → Tiêu đề &amp; mô tả: đổi hậu tố chung thành \" | Sao Việt Home\" cho từng loại nội dung (bài viết, sản phẩm, dự án, trang, danh mục, tag).",
-      "verify": "Số title dài trong audit sau giảm mạnh; title trên Google không còn bị cắt.",
-      "who": "SEO, quản trị website",
-      "src": "OpenSEO, curl"
-    },
-    {
-      "g": "month",
-      "t": "Thêm alt cho 3 ảnh trong template (485 trang)",
-      "why": "Mọi trang báo thiếu đều thiếu đúng 3 ảnh alt nên đó là ảnh trong template. Trên trang chủ có đúng 3 biểu tượng SVG không có thuộc tính alt: <code>phone-svgrepo-com.svg</code>, <code>house.svg</code>, <code>house-fill.svg</code>. Hai logo (<code>logo-sv.png</code> và <code>Logo-Sao-Viet.png</code>) có alt rỗng.",
-      "how": "Trong Header builder hoặc Elementor, đặt alt cho 3 biểu tượng (ví dụ \"Gọi điện\", \"Trang chủ\"); nếu chỉ để trang trí thì để alt rỗng (<code>alt=\"\"</code>) và đặt <code>aria-hidden</code>. Đặt alt \"Sao Việt Home\" cho logo chính.",
-      "verify": "Audit sau không còn báo thiếu alt ở các trang.",
-      "who": "Lập trình web",
-      "src": "OpenSEO, curl (trang chủ)"
-    },
-    {
-      "g": "month",
-      "t": "Xử lý title và meta description trùng (chờ quyết định về nội dung)",
+      "t": "Xử lý title, meta description trùng và 13 trang thiếu meta (chờ quyết định về nội dung)",
       "tag": [
         "warn",
         "Một phần cần người làm nội dung"
       ],
-      "why": "8 title trùng: 3 cặp trang danh mục dự án (<code>/du-an-thi-cong-noi-that-go-oc-cho/…</code> và <code>/du-an-thiet-ke-noi-that-go-oc-cho/…</code> cho biệt thự, chung cư, nhà phố) và 1 cặp sản phẩm <code>sofa-go-oc-cho-ma-sfb-15</code> với <code>sfb-15-2</code>. 18 meta trùng: nhóm sản phẩm kệ tivi, sofa, giường (cùng một mô tả cho 4 đến 5 trang), bàn thờ, hai trang danh mục phòng bếp và phòng khách.",
+      "why": "8 title trùng: 3 cặp trang danh mục dự án (<code>/du-an-thi-cong-noi-that-go-oc-cho/…</code> và <code>/du-an-thiet-ke-noi-that-go-oc-cho/…</code> cho biệt thự, chung cư, nhà phố) và 1 cặp sản phẩm <code>sofa-go-oc-cho-ma-sfb-15</code> với <code>sfb-15-2</code>. 18 meta trùng: nhóm sản phẩm kệ tivi, sofa, giường (cùng một mô tả cho 4 đến 5 trang), bàn thờ, hai trang danh mục phòng bếp và phòng khách. Ngoài ra còn 13 trang thiếu meta description: 6 danh mục dự án (<code>/du-an-thi-cong-noi-that-go-oc-cho/</code> và <code>/du-an-thiet-ke-noi-that-go-oc-cho/</code>: biệt thự, chung cư, nhà phố), 4 danh mục sản phẩm (tủ rượu, bàn phấn, giường ngủ, tủ quần áo), <code>/tin-tuc/</code>, <code>/tag/trang-chu/</code> và <code>/uncategorized/</code>.",
       "how": "Danh mục dự án: đặt title riêng cho từng trang trong Rank Math (có thể phân biệt \"thi công\" và \"thiết kế\"). Sản phẩm: viết meta riêng cho từng mã hoặc xóa meta để Google tự lấy. Cặp sfb-15: quyết định giữ bản nào rồi 301 bản còn lại, việc này cần người làm nội dung.",
       "verify": "Audit sau không còn báo title và meta description trùng.",
       "who": "Nội dung, SEO",
@@ -137,12 +93,38 @@
     },
     {
       "g": "later",
-      "t": "Kiểm tra heading nhảy cấp (88 trang), meta dài (153) và meta ngắn (4)",
-      "why": "Mức thông tin. Số trang nhảy cấp giảm từ 109 xuống 88 sau khi hạ H1 thừa. Chưa tìm nguyên nhân phần còn lại. Ở Mộc Chất, nguyên nhân chính là tiêu đề widget chân trang dùng H5 sau nội dung chỉ có H2; mẫu bài viết ở đây cũng có các tiêu đề H2 của menu bên trái đặt trước nội dung.",
-      "how": "Kiểm tra tiêu đề widget chân trang và các tiêu đề trong menu đầu trang và menu bên trái. Meta dài và ngắn sửa cùng lúc khi viết lại meta cho trang trùng.",
+      "t": "Kiểm tra heading nhảy cấp còn lại (103 trang), meta dài (153) và meta ngắn (4)",
+      "why": "Mức thông tin. Sau khi đổi 3 info box ở header và tiêu đề trang chủ từ H4 sang div, số trang nhảy cấp giảm từ 172 xuống 103. Phần còn lại chủ yếu là H3 'GIỚI THIỆU…' và 'Phương thức đặt mua' trong mô tả từng sản phẩm, và bài viết tự gõ; đã quyết không sửa vì không có chỗ sửa chung.",
+      "how": "Không cần làm thêm. Nếu muốn giảm tiếp, thêm vào đoạn mã WPCode 13503 một bộ lọc đổi H3 đầu tiên trong mô tả sản phẩm thành H2 (cần kiểm tra cỡ chữ). Meta dài và ngắn sửa cùng lúc khi viết lại meta cho trang trùng.",
       "verify": "Audit sau giảm số trang nhảy cấp heading.",
       "who": "Lập trình web",
-      "src": "OpenSEO"
+      "src": "OpenSEO",
+      "tag": [
+        "ok",
+        "Đã giảm từ 172"
+      ]
+    },
+    {
+      "g": "later",
+      "t": "Xử lý trang còn thiếu H1 (<code>/tag/trang-chu/</code>)",
+      "why": "Audit 28/11 14:40 còn báo <code>/tag/trang-chu/</code> thiếu H1 (trang tác giả đã được loại khỏi audit). Trang này dùng mẫu thẻ bài viết khác mẫu đã thêm H1 và ít giá trị tìm kiếm.",
+      "how": "Kiểm tra mẫu thẻ bài viết, thêm Archive Title H1 hoặc đặt noindex nếu không cần lập chỉ mục.",
+      "verify": "Audit sau không còn báo thiếu H1.",
+      "who": "Lập trình web",
+      "src": "OpenSEO (audit 28/11 14:40)"
+    },
+    {
+      "g": "later",
+      "t": "Phản hồi chậm tăng từ 1 lên 193 trang",
+      "tag": [
+        "warn",
+        "Chưa rõ nguyên nhân"
+      ],
+      "why": "Mức thông tin. Audit 14:40 báo 193 trang phản hồi chậm (mẫu 4 trang sản phẩm: 3,9 đến 5,4 giây), trong khi audit 04:58 chỉ có 1. Số vẫn cao ở hai audit liên tiếp (198 và 193). Có thể cache FlyingPress chưa được dựng lại sau lần xóa gần nhất nên bot gặp trang chưa cache; chưa kiểm tra.",
+      "how": "Dùng tính năng preload cache của FlyingPress sau khi xóa cache, rồi chạy lại audit. Nếu số vẫn cao, đo thời gian phản hồi một vài trang sản phẩm có và không có cache.",
+      "verify": "Audit sau lần xóa cache cuối chỉ còn vài trang chậm.",
+      "who": "Quản trị website",
+      "src": "OpenSEO (audit 28/11 14:40)"
     },
     {
       "g": "later",
