@@ -111,20 +111,7 @@
       "how": "Kiểm tra mẫu thẻ bài viết, thêm Archive Title H1 hoặc đặt noindex nếu không cần lập chỉ mục.",
       "verify": "Audit sau không còn báo thiếu H1.",
       "who": "Lập trình web",
-      "src": "OpenSEO (audit 28/11 14:40)"
-    },
-    {
-      "g": "later",
-      "t": "Phản hồi chậm tăng từ 1 lên 193 trang",
-      "tag": [
-        "warn",
-        "Chưa rõ nguyên nhân"
-      ],
-      "why": "Mức thông tin. Audit 14:40 báo 193 trang phản hồi chậm (mẫu 4 trang sản phẩm: 3,9 đến 5,4 giây), trong khi audit 04:58 chỉ có 1. Số vẫn cao ở hai audit liên tiếp (198 và 193). Có thể cache FlyingPress chưa được dựng lại sau lần xóa gần nhất nên bot gặp trang chưa cache; chưa kiểm tra.",
-      "how": "Dùng tính năng preload cache của FlyingPress sau khi xóa cache, rồi chạy lại audit. Nếu số vẫn cao, đo thời gian phản hồi một vài trang sản phẩm có và không có cache.",
-      "verify": "Audit sau lần xóa cache cuối chỉ còn vài trang chậm.",
-      "who": "Quản trị website",
-      "src": "OpenSEO (audit 28/11 14:40)"
+      "src": "OpenSEO (audit 28/11 17:24)"
     },
     {
       "g": "later",

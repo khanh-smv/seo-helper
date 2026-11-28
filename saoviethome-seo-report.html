@@ -40,25 +40,26 @@
             Từ audit đầu tiên (25/11) đến audit 28/11 đã sửa nhiều lỗi nặng:
             liên kết nội bộ hỏng giảm từ 230 xuống 93, trang lỗi 4xx từ 29
             xuống 9, trang có nhiều H1 từ 58 xuống 0, trang thiếu H1 từ 189
-            xuống 1, ảnh thiếu alt từ 482 xuống 0, title dài từ 366 xuống 76, thiếu meta từ 82 xuống 13 (do bỏ tag đã noindex khỏi audit).
+            xuống 1, ảnh thiếu alt từ 482 xuống 0, title dài từ 366 xuống 77, thiếu meta từ 82 xuống 13 (do bỏ tag đã noindex khỏi audit).
             Đã cài Site Kit và nối GA4, Search Console với OpenSEO. Còn lại: 9
             URL cũ chờ người làm nội dung chọn trang đích, title và meta trùng,
-            việc dọn Tag Manager, và phản hồi chậm (193 trang) chưa rõ nguyên
-            nhân. Heading nhảy cấp đã giảm từ 172 xuống 103 sau khi sửa header
-            và trang chủ.
+            việc dọn Tag Manager. Heading nhảy cấp đã giảm từ 172 xuống 103 sau
+            khi sửa header và trang chủ. Mục "phản hồi chậm" của audit giảm từ
+            193 xuống 1 sau khi loại URL lưu trữ theo tháng; 19 URL chuyển
+            hướng chậm qua PHP đã được chuyển sang Cloudflare.
           </p>
           <div class="meta">
             <span><b>Website:</b> saoviethome.vn</span>
             <span><b>Thị trường:</b> Việt Nam, tiếng Việt</span>
             <span><b>Dữ liệu:</b> 25–28/11/2026</span>
             <span
-              ><b>Audit:</b> 25/11 09:50 (595 trang) và 28/11 14:40 (517 trang),
+              ><b>Audit:</b> 25/11 09:50 (595 trang) và 28/11 17:24 (463 trang),
               cả hai quét hết. Lần 25/11 loại <code>/cart/</code>,
               <code>/my-account/</code>, <code>/*/page/</code>,
               <code>?add-to-cart=</code>, <code>?per_page=</code>,
               <code>?ucterms=</code>, <code>?per_row=</code> và
-              <code>?shop_view=list</code>; cấu hình lần 28/11 loại thêm <code>/author/</code> và
-              <code>/product-tag/</code></span
+              <code>?shop_view=list</code>; cấu hình lần 28/11 loại thêm <code>/author/</code>,
+              <code>/product-tag/</code> và <code>/20*/</code></span
             >
           </div>
         </header>
@@ -78,7 +79,7 @@
                 <tr>
                   <th>Chỉ số</th>
                   <th class="n">25/11 (595 trang)</th>
-                  <th class="n">28/11 (517 trang)</th>
+                  <th class="n">28/11 (463 trang)</th>
                   <th>Trạng thái</th>
                   <th>Ghi chú</th>
                 </tr>
@@ -87,9 +88,9 @@
                 <tr>
                   <th scope="row">Số trang quét</th>
                   <td class="n">595</td>
-                  <td class="n">517</td>
+                  <td class="n">463</td>
                   <td><span class="st ok">Quét hết</span></td>
-                  <td>Ít hơn 78 trang vì lần này loại <code>/author/</code> và <code>/product-tag/</code> (68 tag đã noindex). Không so sánh trực tiếp với 595 trang ban đầu</td>
+                  <td>Ít hơn 132 trang vì lần này loại <code>/author/</code>, <code>/product-tag/</code> (68 tag đã noindex) và <code>/20*/</code> (92 URL lưu trữ theo tháng chuyển về trang chủ). Không so sánh trực tiếp với 595 trang ban đầu</td>
                 </tr>
                 <tr>
                   <th scope="row">Liên kết nội bộ hỏng</th>
@@ -150,16 +151,16 @@
                 <tr>
                   <th scope="row">Title dài hơn 60 ký tự</th>
                   <td class="n">366</td>
-                  <td class="n">76</td>
+                  <td class="n">77</td>
                   <td><span class="st ok">Đã giảm</span></td>
                   <td>Sau khi rút hậu tố. Ba trang mẫu còn lại đều là trang dự án có tên dài (62 đến 80 ký tự); chưa xem hết 77 trang</td>
                 </tr>
                 <tr>
                   <th scope="row">Trang phản hồi chậm</th>
                   <td class="n">1</td>
-                  <td class="n">193</td>
-                  <td><span class="st warn">Tăng mạnh</span></td>
-                  <td>Mức thông tin. Mẫu 4 trang sản phẩm: 3,9 đến 5,4 giây. Chưa kiểm tra nguyên nhân (có thể cache chưa được dựng lại sau lần xóa gần nhất)</td>
+                  <td class="n">1</td>
+                  <td><span class="st ok">Đã hết</span></td>
+                  <td>Lần 07:29 và 14:40 báo 198 và 193 trang; loại 92 URL lưu trữ theo tháng (<code>/2025/03/</code>…, Rank Math chuyển về trang chủ qua PHP, 2,2 đến 3,1 giây, không cache) khỏi audit thì còn 1. Nguyên nhân chưa chắc: 12 URL 301 khác (3,4 đến 6,8 giây) không được tính vào mục này</td>
                 </tr>
                 <tr>
                   <th scope="row">Heading nhảy cấp</th>
@@ -184,7 +185,7 @@
           <h2>Đã thực hiện</h2>
           <p class="sub">
             Các việc đã làm từ audit đầu tiên, và kết quả đo được ở audit
-            28/11 (14:40).
+            28/11 (17:24).
           </p>
           <div class="tablebox">
             <table style="min-width: 760px">
@@ -252,9 +253,14 @@
                   <td>Đổi 3 info box ở header (Hotline, VP & nhà máy, VP thiết kế) và tiêu đề &quot;Công trình thực tế…&quot; ở trang chủ từ H4 sang div. Trang chủ giờ là h1 → h2 → h3. Số trang nhảy cấp 172 → 103. Phần trong nội dung (H3 trong mô tả sản phẩm, bài viết tự gõ) quyết định không sửa</td>
                 </tr>
                 <tr>
-                  <th scope="row">Loại <code>/author/</code> và <code>/product-tag/</code> khỏi audit</th>
+                  <th scope="row">Chuyển 19 URL cũ chậm sang Cloudflare</th>
+                  <td class="n">29/11</td>
+                  <td>19 URL (danh mục <code>/phong-bep/…</code>, <code>/phong-khach/…</code>, <code>/phong-ngu/…</code>, 5 URL dự án, <code>/thiet-ke-noi-that/</code>) vốn chuyển qua Rank Math hoặc WordPress, mất 2 đến 6,8 giây. Sau khi nhập: 0,09 đến 0,27 giây. 5 URL (ban-phan, giuong-ngu, tu-quan-ao, ban-an, ghe-an) từng bị WordPress đoán đích là một sản phẩm, nay về đúng danh mục</td>
+                </tr>
+                <tr>
+                  <th scope="row">Loại <code>/author/</code>, <code>/product-tag/</code> và <code>/20*/</code> khỏi audit</th>
                   <td class="n">28/11</td>
-                  <td>Hai nhóm trang không cần chỉ mục. Số trang quét 586 → 517</td>
+                  <td>Ba nhóm trang không cần chỉ mục hoặc chỉ là chuyển hướng. Số trang quét 586 → 463; phản hồi chậm 193 → 1. Không có liên kết nào trỏ tới URL <code>/YYYY/MM/</code> (đã kiểm tra trang chủ, tin tức, sơ đồ trang, feed) và Search Console không có lượt hiển thị nào trong 16 tháng</td>
                 </tr>
               </tbody>
             </table>
@@ -347,7 +353,7 @@
                 </tr>
                 <tr>
                   <th scope="row"><code>/product-tag/saoviethome/</code></th>
-                  <td>Có H1 (tên thẻ, kèm tiền tố "Thẻ:"). Đã noindex nên không còn cần meta description; không còn trong audit từ 14:40.</td>
+                  <td>Có H1 (tên thẻ, kèm tiền tố "Thẻ:"). Đã noindex nên không còn cần meta description; không còn trong audit từ 14:40 trở đi.</td>
                 </tr>
                 <tr>
                   <th scope="row"><code>/tin-tuc/</code> và bài tin tức</th>
@@ -355,7 +361,7 @@
                 </tr>
                 <tr>
                   <th scope="row"><code>/shop/</code></th>
-                  <td>Có H1 "Shop"; audit 14:40 không còn báo thiếu H1. Trang không có link ở menu hay trang chủ, chỉ có nút "Back to products" trên trang sản phẩm.</td>
+                  <td>Có H1 "Shop"; audit 17:24 không còn báo thiếu H1. Trang không có link ở menu hay trang chủ, chỉ có nút "Back to products" trên trang sản phẩm.</td>
                 </tr>
                 <tr>
                   <th scope="row"><code>/phong-khach-go-oc-cho/tu-tho/</code></th>
@@ -376,7 +382,7 @@
                 <tr>
                   <th>Loại lỗi</th>
                   <th class="n">25/11 (595 trang)</th>
-                  <th class="n">28/11 (517 trang)</th>
+                  <th class="n">28/11 (463 trang)</th>
                   <th>Mức</th>
                 </tr>
               </thead>
@@ -438,7 +444,7 @@
                 <tr>
                   <th scope="row">Title quá dài</th>
                   <td class="n">366</td>
-                  <td class="n">76</td>
+                  <td class="n">77</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
@@ -462,7 +468,7 @@
                 <tr>
                   <th scope="row">Phản hồi chậm</th>
                   <td class="n">1</td>
-                  <td class="n">193</td>
+                  <td class="n">1</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
@@ -474,7 +480,7 @@
                 <tr>
                   <th scope="row">Trang sâu trong cấu trúc</th>
                   <td class="n">2</td>
-                  <td class="n">6</td>
+                  <td class="n">—</td>
                   <td>Thông tin</td>
                 </tr>
                 <tr>
@@ -506,18 +512,22 @@
                 OpenSEO chưa có thông tin về mục tiêu hay đối thủ.
               </li>
               <li>
-                <b>Phản hồi chậm (1 → 193) chưa tìm nguyên nhân.</b> Chưa đo thời
-                gian phản hồi từng trang. Heading nhảy cấp còn 103 chưa xem
-                chi tiết, chỉ kiểm tra trang chủ và một trang bàn thờ. Trang
-                còn thiếu H1: <code>/tag/trang-chu/</code>.
+                <b>Phản hồi chậm:</b> kiểm tra 26 trong 92 URL lưu trữ theo tháng (đều
+                chậm 2,2 đến 3,1 giây) và 2 trang sản phẩm (nhanh, 219 đến 800
+                ms khi có cache). Chưa biết vì sao các trang sản phẩm (gba-14…)
+                từng đo 3,9 đến 5,4 giây ở lần 14:40, và chưa biết ngưỡng "chậm"
+                của audit (12 URL 301 đo 3,4 đến 6,8 giây không được tính là
+                chậm ở lần 17:24). Heading nhảy cấp còn 103 chưa xem chi tiết, chỉ kiểm
+                tra trang chủ và một trang bàn thờ. Trang còn thiếu H1:
+                <code>/tag/trang-chu/</code>.
               </li>
               <li>
                 Cấu hình loại trừ của audit 28/11 không được đối chiếu lại với
                 lần 25/11, nên chênh lệch 9 trang (595 → 586) chưa rõ nguyên
                 nhân. Số trang quét giảm vì lần 14:40 loại thêm <code>/author/</code> và
-                <code>/product-tag/</code>; các số liệu giảm theo (thiếu meta, trang
+                <code>/product-tag/</code>, lần 17:24 loại thêm <code>/20*/</code>; các số liệu giảm theo (thiếu meta, trang
                 noindex) không hoàn toàn do sửa lỗi. Các audit khác cùng ngày
-                (03:10, 04:42, 07:29) không dùng để so sánh.
+                (03:10, 04:42, 07:29, 14:40) không dùng để so sánh.
               </li>
               <li>
                 Số liên kết hỏng còn 93: chỉ kiểm tra mẫu 12 liên kết của audit
@@ -531,7 +541,7 @@
             <ul>
               <li>
                 <b>OpenSEO:</b> site audit 25/11/2026 (595 trang) và 28/11/2026
-                14:40 (517 trang, không chạy Lighthouse); đo lường GA4 và dữ
+                17:24 (463 trang, không chạy Lighthouse); đo lường GA4 và dữ
                 liệu Search Console (29/10 đến 25/11).
               </li>
               <li>
