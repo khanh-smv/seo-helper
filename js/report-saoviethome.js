@@ -32,13 +32,13 @@
     },
     {
       "g": "now",
-      "t": "Chuyển hướng 9 URL 404 còn lại",
+      "t": "Chuyển hướng 6 URL 404 còn lại",
       "tag": [
         "warn",
         "Chờ người làm nội dung xác nhận đích"
       ],
-      "why": "Audit 28/11 còn 93 liên kết hỏng và 9 trang 4xx, trỏ tới đúng 9 URL chưa chuyển hướng (ví dụ <code>/cac-mau-ban-ghe-an-go-oc-cho-cao-cap-2023/</code>, <code>/xuong-noi-that-saoviethome/</code>, <code>/tu-ruou-go-oc-cho/</code>). Đã có đích đề xuất theo chủ đề cho từng URL, nhưng đích là phỏng đoán (bài cũ đã đổi tên), một URL (<code>/nha-anh-duc-bac-ninh/</code>) không thấy bài khớp.",
-      "how": "Người làm nội dung chốt đích cho 9 URL (file <code>saoviethome-redirects-can-xac-nhan.csv</code> trong thư mục temp), rồi nhập vào danh sách Cloudflare Bulk Redirects như 17 URL đã làm.",
+      "why": "Audit 30/11 còn 28 liên kết hỏng và 6 trang 4xx (trước đó 93 và 9, do đã cập nhật liên kết trong nội dung), đều trỏ tới 6 URL chưa chuyển hướng (<code>/cac-mau-ban-ghe-an-go-oc-cho-cao-cap-2023/</code>, <code>/tu-bep-go-oc-cho-sao-viet-home/</code>, <code>/tu-ruou-go-oc-cho/</code>, <code>/top-nhung-bo-suu-tap-cac-mau-sofa-go-oc-cho-cao-cap-2023/</code>, <code>/nha-anh-duc-bac-ninh/</code>, 1 trang ảnh). Nguồn liên kết: 2 trang danh mục và 8 bài tin tức. Đã có đích đề xuất theo chủ đề cho từng URL, nhưng đích là phỏng đoán (bài cũ đã đổi tên), một URL (<code>/nha-anh-duc-bac-ninh/</code>) không thấy bài khớp.",
+      "how": "Người làm nội dung chốt đích cho các URL (file <code>saoviethome-redirects-can-xac-nhan.csv</code> trong thư mục temp), rồi nhập vào danh sách Cloudflare Bulk Redirects như 17 URL đã làm.",
       "verify": "Audit sau không còn liên kết hỏng và trang 4xx; các URL cũ trả 301 về đúng trang đích.",
       "who": "Nội dung chọn đích, quản trị Cloudflare",
       "src": "OpenSEO (audit 28/11), kiểm tra trực tiếp"
@@ -103,15 +103,6 @@
         "ok",
         "Đã giảm từ 172"
       ]
-    },
-    {
-      "g": "later",
-      "t": "Xử lý trang còn thiếu H1 (<code>/tag/trang-chu/</code>)",
-      "why": "Audit 28/11 14:40 còn báo <code>/tag/trang-chu/</code> thiếu H1 (trang tác giả đã được loại khỏi audit). Trang này dùng mẫu thẻ bài viết khác mẫu đã thêm H1 và ít giá trị tìm kiếm.",
-      "how": "Kiểm tra mẫu thẻ bài viết, thêm Archive Title H1 hoặc đặt noindex nếu không cần lập chỉ mục.",
-      "verify": "Audit sau không còn báo thiếu H1.",
-      "who": "Lập trình web",
-      "src": "OpenSEO (audit 28/11 18:19)"
     },
     {
       "g": "later",
