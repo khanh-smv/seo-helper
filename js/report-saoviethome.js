@@ -31,26 +31,13 @@
       "src": "OpenSEO (đo lường GA4), HTML trang chủ, WPCode (28/11)"
     },
     {
-      "g": "now",
-      "t": "Chuyển hướng 6 URL 404 còn lại",
-      "tag": [
-        "warn",
-        "Chờ người làm nội dung xác nhận đích"
-      ],
-      "why": "Audit 30/11 còn 28 liên kết hỏng và 6 trang 4xx (trước đó 93 và 9, do đã cập nhật liên kết trong nội dung), đều trỏ tới 6 URL chưa chuyển hướng (<code>/cac-mau-ban-ghe-an-go-oc-cho-cao-cap-2023/</code>, <code>/tu-bep-go-oc-cho-sao-viet-home/</code>, <code>/tu-ruou-go-oc-cho/</code>, <code>/top-nhung-bo-suu-tap-cac-mau-sofa-go-oc-cho-cao-cap-2023/</code>, <code>/nha-anh-duc-bac-ninh/</code>, 1 trang ảnh). Nguồn liên kết: 2 trang danh mục và 8 bài tin tức. Đã có đích đề xuất theo chủ đề cho từng URL, nhưng đích là phỏng đoán (bài cũ đã đổi tên), một URL (<code>/nha-anh-duc-bac-ninh/</code>) không thấy bài khớp.",
-      "how": "Người làm nội dung chốt đích cho các URL (file <code>saoviethome-redirects-can-xac-nhan.csv</code> trong thư mục temp), rồi nhập vào danh sách Cloudflare Bulk Redirects như 17 URL đã làm.",
-      "verify": "Audit sau không còn liên kết hỏng và trang 4xx; các URL cũ trả 301 về đúng trang đích.",
-      "who": "Nội dung chọn đích, quản trị Cloudflare",
-      "src": "OpenSEO (audit 28/11), kiểm tra trực tiếp"
-    },
-    {
       "g": "month",
-      "t": "Xử lý title, meta description trùng và 13 trang thiếu meta (chờ quyết định về nội dung)",
+      "t": "Xử lý title và meta description trùng (chờ quyết định về nội dung)",
       "tag": [
         "warn",
         "Một phần cần người làm nội dung"
       ],
-      "why": "8 title trùng: 3 cặp trang danh mục dự án (<code>/du-an-thi-cong-noi-that-go-oc-cho/…</code> và <code>/du-an-thiet-ke-noi-that-go-oc-cho/…</code> cho biệt thự, chung cư, nhà phố) và 1 cặp sản phẩm <code>sofa-go-oc-cho-ma-sfb-15</code> với <code>sfb-15-2</code>. 18 meta trùng: nhóm sản phẩm kệ tivi, sofa, giường (cùng một mô tả cho 4 đến 5 trang), bàn thờ, hai trang danh mục phòng bếp và phòng khách. Ngoài ra còn 13 trang thiếu meta description: 6 danh mục dự án (<code>/du-an-thi-cong-noi-that-go-oc-cho/</code> và <code>/du-an-thiet-ke-noi-that-go-oc-cho/</code>: biệt thự, chung cư, nhà phố), 4 danh mục sản phẩm (tủ rượu, bàn phấn, giường ngủ, tủ quần áo), <code>/tin-tuc/</code>, <code>/tag/trang-chu/</code> và <code>/uncategorized/</code>.",
+      "why": "8 title trùng: 3 cặp trang danh mục dự án (<code>/du-an-thi-cong-noi-that-go-oc-cho/…</code> và <code>/du-an-thiet-ke-noi-that-go-oc-cho/…</code> cho biệt thự, chung cư, nhà phố) và 1 cặp sản phẩm <code>sofa-go-oc-cho-ma-sfb-15</code> với <code>sfb-15-2</code>. 18 meta trùng: nhóm sản phẩm kệ tivi, sofa, giường (cùng một mô tả cho 4 đến 5 trang), bàn thờ, hai trang danh mục phòng bếp và phòng khách.",
       "how": "Danh mục dự án: đặt title riêng cho từng trang trong Rank Math (có thể phân biệt \"thi công\" và \"thiết kế\"). Sản phẩm: viết meta riêng cho từng mã hoặc xóa meta để Google tự lấy. Cặp sfb-15: quyết định giữ bản nào rồi 301 bản còn lại, việc này cần người làm nội dung.",
       "verify": "Audit sau không còn báo title và meta description trùng.",
       "who": "Nội dung, SEO",
