@@ -303,7 +303,8 @@ tbody th {
   font-weight: 500;
 }
 
-td small {
+td small,
+th[scope="row"] small {
   display: block;
   color: var(--muted-foreground);
   font-size: 0.8125rem;

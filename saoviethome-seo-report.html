@@ -183,88 +183,207 @@
         <section id="da-lam">
           <h2>Đã thực hiện</h2>
           <p class="sub">
-            Các việc đã làm từ audit đầu tiên, và kết quả đo được ở audit
-            28/11 (18:19).
+            Các việc đã làm từ audit đầu tiên (25/11) và kết quả đo được ở các
+            audit sau đó, mới nhất là 30/11. Mỗi việc ghi ngày thực hiện bên
+            dưới tên việc.
           </p>
           <div class="tablebox">
             <table style="min-width: 760px">
               <thead>
                 <tr>
                   <th>Việc</th>
-                  <th class="n">Ngày</th>
+                  <th>Đã làm</th>
                   <th>Kết quả</th>
+                  <th>Trạng thái</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <th scope="row">Cài Site Kit, nối GA4 và Search Console</th>
-                  <td class="n">28/11</td>
-                  <td>Xem mục Đo lường truy cập</td>
+                  <th scope="row">
+                    Cài Site Kit, nối GA4 và Search Console<small>28/11</small>
+                  </th>
+                  <td>
+                    Cài plugin Site Kit và nối GA4, Search Console với OpenSEO.
+                  </td>
+                  <td>Xem mục Đo lường truy cập.</td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Chuyển hướng 301 bằng Cloudflare Bulk Redirects</th>
-                  <td class="n">28/11</td>
-                  <td>19 URL cũ chuyển tới trang đích (15 URL khớp slug, 2 chuỗi chuyển hướng, danh mục <code>tu-tho</code> và <code>phong-khach/tu-tho-ban-tho</code>). Liên kết hỏng 230 → 93, trang 4xx 29 → 9, chuỗi chuyển hướng 2 → 0</td>
+                  <th scope="row">
+                    Chuyển hướng 301 bằng Cloudflare Bulk Redirects<small>28/11</small>
+                  </th>
+                  <td>
+                    19 URL cũ chuyển tới trang đích (15 URL khớp slug, 2 chuỗi
+                    chuyển hướng, danh mục <code>tu-tho</code> và
+                    <code>phong-khach/tu-tho-ban-tho</code>).
+                  </td>
+                  <td>
+                    Liên kết hỏng 230 xuống 93, trang 4xx 29 xuống 9, chuỗi
+                    chuyển hướng 2 xuống 0.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Gỡ link xem trước <code>?p=…&amp;preview=true</code> khỏi mô tả sản phẩm</th>
-                  <td class="n">28/11</td>
-                  <td>25 sản phẩm (GBA, GNG). Bốn URL <code>?p=</code> không còn xuất hiện</td>
+                  <th scope="row">
+                    Gỡ link xem trước <code>?p=…&amp;preview=true</code> khỏi mô
+                    tả sản phẩm<small>28/11</small>
+                  </th>
+                  <td>Gỡ link ở 25 sản phẩm (GBA, GNG).</td>
+                  <td>Bốn URL <code>?p=</code> không còn xuất hiện.</td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Tạo lại sơ đồ trang danh mục sản phẩm</th>
-                  <td class="n">28/11</td>
-                  <td>Sơ đồ còn liệt kê slug cũ <code>tu-tho</code>; tắt rồi bật lại mục &quot;Danh mục sản phẩm&quot; trong Rank Math mới cập nhật được (xóa transient và cập nhật danh mục không đủ)</td>
+                  <th scope="row">
+                    Tạo lại sơ đồ trang danh mục sản phẩm<small>28/11</small>
+                  </th>
+                  <td>
+                    Sơ đồ còn liệt kê slug cũ <code>tu-tho</code>. Tắt rồi bật
+                    lại mục &quot;Danh mục sản phẩm&quot; trong Rank Math.
+                  </td>
+                  <td>
+                    Sơ đồ mới cập nhật được sau cách này (xóa transient và cập
+                    nhật danh mục không đủ).
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Trang chủ: title, meta description, H1</th>
-                  <td class="n">28/11</td>
-                  <td>Title &quot;Thi Công Nội Thất Gỗ Óc Chó Cao Cấp | Sao Việt Home&quot; (51 ký tự), meta 151 ký tự, 1 H1. H1 hiện là &quot;Một thành viên của Sao Mộc Vương Group (SMV Group)&quot;, chưa chứa từ khóa</td>
+                  <th scope="row">
+                    Trang chủ: title, meta description, H1<small>28/11</small>
+                  </th>
+                  <td>
+                    Title &quot;Thi Công Nội Thất Gỗ Óc Chó Cao Cấp | Sao Việt
+                    Home&quot; (51 ký tự), meta 151 ký tự, 1 H1.
+                  </td>
+                  <td>
+                    H1 hiện là &quot;Một thành viên của Sao Mộc Vương Group (SMV
+                    Group)&quot;, chưa chứa từ khóa.
+                  </td>
+                  <td><span class="st warn">Một phần</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Đoạn mã WPCode &quot;Đổi H1 trong nội dung thành H2&quot; (snippet 13503)</th>
-                  <td class="n">28/11</td>
-                  <td>Hạ H1 thừa trong nội dung sản phẩm, bài viết, dự án và mô tả danh mục xuống H2. Số trang nhiều H1 58 → 0. Giữ đoạn mã này; tắt thì H1 thừa quay lại</td>
+                  <th scope="row">
+                    Đoạn mã WPCode &quot;Đổi H1 trong nội dung thành H2&quot;
+                    (snippet 13503)<small>28/11</small>
+                  </th>
+                  <td>
+                    Hạ H1 thừa trong nội dung sản phẩm, bài viết, dự án và mô tả
+                    danh mục xuống H2.
+                  </td>
+                  <td>
+                    Số trang nhiều H1 58 xuống 0. Giữ đoạn mã này; tắt thì H1 thừa
+                    quay lại.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Thêm H1 vào mẫu giao diện</th>
-                  <td class="n">28/11</td>
-                  <td>Mẫu bài viết (Post Title, 28px), mẫu danh mục (Archive Title), bố cục sản phẩm (cho <code>/shop/</code>, danh mục và tag sản phẩm), trang Giới thiệu và Liên hệ (đổi thẻ tiêu đề có sẵn sang H1, giao diện không đổi). Mẫu bài viết và danh mục thêm tiêu đề hiển thị mới. Sau khi xóa cache FlyingPress, số trang thiếu H1 còn 2</td>
+                  <th scope="row">
+                    Thêm H1 vào mẫu giao diện<small>28/11</small>
+                  </th>
+                  <td>
+                    Mẫu bài viết (Post Title, 28px), mẫu danh mục (Archive
+                    Title), bố cục sản phẩm (cho <code>/shop/</code>, danh mục và
+                    tag sản phẩm), trang Giới thiệu và Liên hệ (đổi thẻ tiêu đề
+                    có sẵn sang H1, giao diện không đổi). Mẫu bài viết và danh
+                    mục thêm tiêu đề hiển thị mới.
+                  </td>
+                  <td>
+                    Sau khi xóa cache FlyingPress, số trang thiếu H1 còn 2.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Đặt noindex cho tag sản phẩm</th>
-                  <td class="n">28/11</td>
-                  <td>68 trang <code>/product-tag/…</code> không còn trong sơ đồ trang; trang noindex 1 → 69</td>
+                  <th scope="row">
+                    Đặt noindex cho tag sản phẩm<small>28/11</small>
+                  </th>
+                  <td>Đặt noindex cho 68 trang <code>/product-tag/…</code>.</td>
+                  <td>
+                    Các trang này không còn trong sơ đồ trang; trang noindex 1
+                    lên 69.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Rút ngắn hậu tố title</th>
-                  <td class="n">28/11</td>
-                  <td>Đổi tên website trong WordPress (Rank Math dùng làm hậu tố). Title dài 368 → 77</td>
+                  <th scope="row">
+                    Rút ngắn hậu tố title<small>28/11</small>
+                  </th>
+                  <td>
+                    Đổi tên website trong WordPress (Rank Math dùng làm hậu tố).
+                  </td>
+                  <td>Title dài 368 xuống 77.</td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Bổ sung alt cho ảnh template và ảnh sản phẩm</th>
-                  <td class="n">28/11</td>
-                  <td>Ảnh thiếu alt 485 → 0</td>
+                  <th scope="row">
+                    Bổ sung alt cho ảnh template và ảnh sản phẩm<small>28/11</small>
+                  </th>
+                  <td>Thêm alt cho ảnh trong template và ảnh sản phẩm.</td>
+                  <td>Ảnh thiếu alt 485 xuống 0.</td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Heading nhảy cấp do mẫu giao diện</th>
-                  <td class="n">28/11</td>
-                  <td>Đổi 3 info box ở header (Hotline, VP & nhà máy, VP thiết kế) và tiêu đề &quot;Công trình thực tế…&quot; ở trang chủ từ H4 sang div. Trang chủ giờ là h1 → h2 → h3. Số trang nhảy cấp 172 → 103. Phần trong nội dung (H3 trong mô tả sản phẩm, bài viết tự gõ) quyết định không sửa</td>
+                  <th scope="row">
+                    Heading nhảy cấp do mẫu giao diện<small>28/11</small>
+                  </th>
+                  <td>
+                    Đổi 3 info box ở header (Hotline, VP &amp; nhà máy, VP thiết
+                    kế) và tiêu đề &quot;Công trình thực tế…&quot; ở trang chủ từ
+                    H4 sang div.
+                  </td>
+                  <td>
+                    Trang chủ giờ là h1, h2, h3. Số trang nhảy cấp 172 xuống 103.
+                    Phần trong nội dung (H3 trong mô tả sản phẩm, bài viết tự
+                    gõ) quyết định không sửa.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Sửa liên kết hỏng trong nội dung và bổ sung 12 meta description</th>
-                  <td class="n">30/11</td>
-                  <td>Đổi liên kết cũ trong 2 trang danh mục và 9 bài tin tức sang danh mục sản phẩm hiện có (sofa, bàn ăn, tủ bếp, tủ rượu); bỏ 2 liên kết tới trang không có đích. Bổ sung meta description cho 12 trang (6 danh mục dự án, 4 danh mục sản phẩm, Tin tức, Uncategorized). Liên kết hỏng 28 → 0, 4xx 6 → 0, thiếu meta 13 → 0</td>
+                  <th scope="row">
+                    Sửa liên kết hỏng trong nội dung và bổ sung 12 meta
+                    description<small>30/11</small>
+                  </th>
+                  <td>
+                    Đổi liên kết cũ trong 2 trang danh mục và 9 bài tin tức sang
+                    danh mục sản phẩm hiện có (sofa, bàn ăn, tủ bếp, tủ rượu); bỏ
+                    2 liên kết tới trang không có đích. Bổ sung meta description
+                    cho 12 trang (6 danh mục dự án, 4 danh mục sản phẩm, Tin tức,
+                    Uncategorized).
+                  </td>
+                  <td>Liên kết hỏng 28 xuống 0, 4xx 6 xuống 0, thiếu meta 13 xuống 0.</td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Chuyển 19 URL cũ chậm sang Cloudflare</th>
-                  <td class="n">29/11</td>
-                  <td>19 URL (danh mục <code>/phong-bep/…</code>, <code>/phong-khach/…</code>, <code>/phong-ngu/…</code>, 5 URL dự án, <code>/thiet-ke-noi-that/</code>) vốn chuyển qua Rank Math hoặc WordPress, mất 2 đến 6,8 giây. Sau khi nhập: 0,09 đến 0,27 giây. 5 URL (ban-phan, giuong-ngu, tu-quan-ao, ban-an, ghe-an) từng bị WordPress đoán đích là một sản phẩm, nay về đúng danh mục</td>
+                  <th scope="row">
+                    Chuyển 19 URL cũ chậm sang Cloudflare<small>29/11</small>
+                  </th>
+                  <td>
+                    19 URL (danh mục <code>/phong-bep/…</code>,
+                    <code>/phong-khach/…</code>, <code>/phong-ngu/…</code>, 5 URL
+                    dự án, <code>/thiet-ke-noi-that/</code>) vốn chuyển qua Rank
+                    Math hoặc WordPress, mất 2 đến 6,8 giây.
+                  </td>
+                  <td>
+                    Sau khi nhập: 0,09 đến 0,27 giây. 5 URL (ban-phan, giuong-ngu,
+                    tu-quan-ao, ban-an, ghe-an) từng bị WordPress đoán đích là
+                    một sản phẩm, nay về đúng danh mục.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Loại <code>/author/</code>, <code>/product-tag/</code> và <code>/20*/</code> khỏi audit</th>
-                  <td class="n">28/11</td>
-                  <td>Ba nhóm trang không cần chỉ mục hoặc chỉ là chuyển hướng. Số trang quét 586 → 463; phản hồi chậm 193 → 1. Không có liên kết nào trỏ tới URL <code>/YYYY/MM/</code> (đã kiểm tra trang chủ, tin tức, sơ đồ trang, feed) và Search Console không có lượt hiển thị nào trong 16 tháng</td>
+                  <th scope="row">
+                    Loại <code>/author/</code>, <code>/product-tag/</code> và
+                    <code>/20*/</code> khỏi audit<small>28/11</small>
+                  </th>
+                  <td>
+                    Ba nhóm trang không cần chỉ mục hoặc chỉ là chuyển hướng.
+                    Không có liên kết nào trỏ tới URL <code>/YYYY/MM/</code> (đã
+                    kiểm tra trang chủ, tin tức, sơ đồ trang, feed).
+                  </td>
+                  <td>
+                    Số trang quét 586 xuống 463; phản hồi chậm 193 xuống 1. Search
+                    Console không có lượt hiển thị nào cho URL <code>/YYYY/MM/</code>
+                    trong 16 tháng.
+                  </td>
+                  <td><span class="st ok">Xong</span></td>
                 </tr>
               </tbody>
             </table>
